@@ -49,7 +49,7 @@ const OurProjects = () => {
       link: "https://gotan.in/",
     },
     {
-      tag: "Food Partner Portal (Restaurant Admin Panel)",
+      tag: "Food Partner Portal (Restaurant Admin Panel) ",
       title: "Thaiseva Food Partner",
       loc: "Thailand, Bangkok",
       img: "/images/thaisevaFood.png",
