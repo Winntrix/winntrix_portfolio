@@ -78,7 +78,7 @@ const OurProjects = () => {
       title: "GOTAN STORE",
       loc: "Rajasthan, India",
       img: "/images/gotanApp.png",
-      link: "https://play.google.com/store/apps/details?id=com.digistall.gotan",
+      link: "https://play.google.com/store/apps/details?id=com.digistall.gotan1",
     },
     {
       tag: "Delivery Partner App",
