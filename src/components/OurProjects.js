@@ -85,14 +85,14 @@ const OurProjects = () => {
       title: "DIGITAL RIDER",
       loc: "Rajasthan, India",
       img: "/images/digitalRiderApp.png",
-      link: "https://play.google.com/store/apps/details?id=com.digistall.rider",
+      link: "https://play.google.com/store/apps/details?id=com.digistall.rider1",
     },
     {
       tag: "Delivery Partner App",
       title: "DIGISTALL",
       loc: "Rajasthan, India",
       img: "/images/digistallApp.png",
-      link: "https://play.google.com/store/apps/details?id=com.digistall.digistall",
+      link: "https://play.google.com/store/apps/details?id=com.digistall.digistall1",
     },
     {
       tag: "Quotes Status & Suvichar App",
