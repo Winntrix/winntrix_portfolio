@@ -28,6 +28,20 @@ const OurProjects = () => {
       link: "https://jasaen.com/",
     },
     {
+      tag: "Hospital & Appointment Booking Website",
+      title: "Navyug Medical Center",
+      loc: "Basti, Uttar Pradesh",
+      img: "/images/navyug.png",
+      link: "https://www.navyugmedicalcenter.in/",
+    },
+    {
+      tag: "Hindi News Portal",
+      title: "UP Jansamvad News",
+      loc: "Aligarh, Uttar Pradesh",
+      img: "/images/upjansamvad.png",
+      link: "https://www.upjansamvadnews.in/",
+    },
+    {
       tag: "Ticket Booking Platform",
       title: "Wooziee",
       loc: "Navi Mumbai, India",
